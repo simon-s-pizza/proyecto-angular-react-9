@@ -1,16 +1,66 @@
-# React + Vite
+# FitTracker UI – Maquetación en React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto corresponde a la actividad GA1-220501096-03-AA1-EV09, cuyo objetivo es implementar la maquetación de la interfaz gráfica del prototipo FitTracker – Workout Management utilizando HTML y CSS dentro de un entorno React con Vite.
 
-Currently, two official plugins are available:
+## Descripción del proyecto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+FitTracker UI es una interfaz web diseñada siguiendo los principios de maquetación profesional. La estructura del proyecto replica las vistas creadas en Figma, aplicando etiquetas semánticas, organización visual coherente y uso adecuado de Flexbox y CSS Grid.  
+El desarrollo se centra en la construcción de la maqueta sin funcionalidad JavaScript adicional.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- HTML5 semántico
+- CSS3 (Flexbox y CSS Grid)
+- Node.js y npm
 
-## Expanding the ESLint configuration
+## Estructura del proyecto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+fittracker-ui/
+│
+├── public/
+│
+├── src/
+│ ├── assets/
+│ │ ├── fonts/
+│ │ ├── icons/
+│ │ ├── images/
+│ │ └── videos/
+│ │
+│ ├── styles/
+│ │ └── main.css
+│ │
+│ ├── templates/
+│ │ └── (otras páginas si son necesarias)
+│ │
+│ ├── App.jsx
+│ ├── main.jsx
+│ └── index.css
+│
+├── package.json
+├── README.md
+└── vite.config.js
+
+## Objetivos de la actividad
+
+- Implementar correctamente una maquetación web basada en el prototipo UI.
+- Utilizar etiquetas semánticas como `header`, `section`, `nav`, `article` y `footer`.
+- Mantener una estructura de carpetas organizada.
+- Aplicar estilos siguiendo el diseño del prototipo en Figma.
+- Garantizar que la maquetación sea responsive según el diseño requerido.
+- Separar la estructura (HTML/JSX) de los estilos (CSS).
+
+## Repositorio
+
+Este repositorio contiene la estructura solicitada para la entrega de la actividad EV09.
+
+## resultado
+
+![alt text](../image.png)
+
+## Autor
+
+Aprendiz: simon carmona toro
+Programa: Análisis y Desarrollo de Software  
+SENA – Centro de Formación
